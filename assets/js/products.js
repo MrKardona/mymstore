@@ -117,5 +117,6 @@ const PRODUCTS = [
   { id: "jordan-spizike-low-oliva", name: "Jordan Spizike Low Oliva", brand: "Jordan", cat: "nike", img: "jordan-spizike-low-oliva.webp", price: 530000, sizes: "7.y", qty: 0, tag: "Jordan", desc: "Spizike Low en negro y oliva con gamuza café y suela crema." },
   { id: "jordan-3-retro-azul-marino-ps", name: "Air Jordan 3 Retro Azul Marino (PS)", brand: "Jordan", cat: "nike", img: "jordan-3-retro-azul-marino-ps.webp", price: 630000, sizes: "5.5 9us women", qty: 9, tag: "Jordan", desc: "Jordan 3 para niños en azul marino con detalles azules y rojos." },
   { id: "jordan-strap-azul", name: "Jordan Low Strap Azul", brand: "Jordan", cat: "nike", img: "jordan-strap-azul.webp", price: 480000, sizes: "8.5 US Men", qty: 0, tag: "Jordan", desc: "Jordan low con correa en azul marino y crema. Ajuste firme, estilo distinto." },
-  { id: "air-jordan-3-retro-og", name: "Air jordan 3 retro OG", brand: "Nike", cat: "nike", img: "air-jordan-3-retro-og.webp", price: 0, sizes: "8.5", qty: 1, tag: "", desc: "Air jordan 3 retro OG 100% original." }
+  { id: "air-jordan-3-retro-og", name: "Air jordan 3 retro OG", brand: "Nike", cat: "nike", img: "air-jordan-3-retro-og.webp", price: 0, sizes: "8.5", qty: 1, tag: "", desc: "Air jordan 3 retro OG 100% original." },
+  { id: "nike-air-force-1-07-lx-vibram", name: "Nike Air Force 1 '07 LX Vibram", brand: "Nike", cat: "nike", img: "nike-air-force-1-07-lx-vibram.webp", price: 0, sizes: "8.5", qty: 0, tag: "", desc: "Nike Air Force 1 '07 LX Vibram 100% original." }
 ];
