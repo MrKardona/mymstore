@@ -118,5 +118,6 @@ const PRODUCTS = [
   { id: "jordan-strap-azul", name: "Jordan Low Strap Azul", brand: "Jordan", cat: "nike", img: "jordan-strap-azul.webp", price: 480000, sizes: "8.5 US Men", qty: 0, tag: "Jordan", desc: "Jordan low con correa en azul marino y crema. Ajuste firme, estilo distinto." },
   { id: "air-jordan-3-retro-og", name: "Air jordan 3 retro OG", brand: "Nike", cat: "nike", img: "air-jordan-3-retro-og.webp", price: 0, sizes: "8.5", qty: 1, tag: "", desc: "Air jordan 3 retro OG 100% original." },
   { id: "nike-air-force-1-07-lx-vibram", name: "Nike Air Force 1 '07 LX Vibram", brand: "Nike", cat: "nike", img: "nike-air-force-1-07-lx-vibram.webp", price: 0, sizes: "8.5", qty: 1, tag: "", desc: "Nike Air Force 1 '07 LX Vibram 100% original." },
-  { id: "dunk-low-suede-panda", name: "Dunk low suede panda gamuza", brand: "Nike", cat: "nike", img: "dunk-low-suede-panda.webp", price: 460, sizes: "8.5", qty: 1, tag: "", desc: "Dunk low suede panda 100% original." }
+  { id: "dunk-low-suede-panda", name: "Dunk low suede panda gamuza", brand: "Nike", cat: "nike", img: "dunk-low-suede-panda.webp", price: 460, sizes: "8.5", qty: 1, tag: "", desc: "Dunk low suede panda 100% original." },
+  { id: "air-jordan-1-high-og-rojo", name: "Air jordan 1 high OG rojo", brand: "Nike", cat: "nike", img: "air-jordan-1-high-og-rojo.webp", price: 650, sizes: "10", qty: 1, tag: "", desc: "Air jordan 1 high OG rojo 100% original." }
 ];
