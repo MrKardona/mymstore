@@ -125,5 +125,9 @@ const PRODUCTS = [
   { id: "jordan-spizike-low", name: "Jordan spizike low", brand: "Nike", cat: "nike", img: "jordan-spizike-low.webp", price: 500, sizes: "7", qty: 1, tag: "", desc: "Jordan spizike low 100% original." },
   { id: "air-jordan-3-sail-and-jade-aura", name: "Air jordan 3 Sail and jade aura", brand: "Nike", cat: "nike", img: "air-jordan-3-sail-and-jade-aura.webp", price: 720, sizes: "9.5", qty: 1, tag: "", desc: "Air jordan 3 Sail and jade aura 100% original." },
   { id: "nike-air-max-95-big-bubble-se", name: "Nike air max 95 \"Big Bubble\" SE", brand: "Nike", cat: "nike", img: "nike-air-max-95-big-bubble-se.webp", price: 650, sizes: "8", qty: 1, tag: "", desc: "Nike air max 95 \"Big Bubble\" SE 100% original." },
-  { id: "nike-v2k-run", name: "Nike v2K Run", brand: "Nike", cat: "nike", img: "nike-v2k-run.webp", price: 390, sizes: "5.5 women", qty: 1, tag: "", desc: "Nike v2K Run 100% original." }
+  { id: "nike-v2k-run", name: "Nike v2K Run", brand: "Nike", cat: "nike", img: "nike-v2k-run.webp", price: 390, sizes: "5.5 women", qty: 1, tag: "", desc: "Nike v2K Run 100% original." },
+  { id: "nike-air-max-95-big-bubble", name: "Nike Air Max 95 Big Bubble", brand: "Nike", cat: "nike", img: "nike-air-max-95-big-bubble.webp", price: 690, sizes: "7 men", qty: 1, tag: "", desc: "Nike Air Max 95 Big Bubble 100% original." },
+  { id: "nike-air-max-95-negro", name: "Nike air Max 95 negro", brand: "Nike", cat: "nike", img: "nike-air-max-95-negro.webp", price: 500, sizes: "6.5", qty: 1, tag: "", desc: "Nike air Max 95 negro 100% original." },
+  { id: "nike-air-liquid-max", name: "Nike Air Liquid Max", brand: "Nike", cat: "nike", img: "nike-air-liquid-max.webp", price: 780, sizes: "7.5 y 8.5 men", qty: 1, tag: "", desc: "Nike Air Liquid Max 100% original." },
+  { id: "salomon-xt-6-plateados", name: "Salomon xt-6 plateados", brand: "Nike", cat: "nike", img: "salomon-xt-6-plateados.webp", price: 650, sizes: "6/6.5/ 7.5/8 women", qty: 1, tag: "", desc: "Salomon xt-6 plateados 100% original." }
 ];
