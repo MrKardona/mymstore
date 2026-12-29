@@ -120,5 +120,10 @@ const PRODUCTS = [
   { id: "nike-air-force-1-07-lx-vibram", name: "Nike Air Force 1 '07 LX Vibram", brand: "Nike", cat: "nike", img: "nike-air-force-1-07-lx-vibram.webp", price: 0, sizes: "8.5", qty: 1, tag: "", desc: "Nike Air Force 1 '07 LX Vibram 100% original." },
   { id: "dunk-low-suede-panda", name: "Dunk low suede panda gamuza", brand: "Nike", cat: "nike", img: "dunk-low-suede-panda.webp", price: 460, sizes: "8.5", qty: 1, tag: "", desc: "Dunk low suede panda 100% original." },
   { id: "air-jordan-1-high-og-rojo", name: "Air jordan 1 high OG rojo", brand: "Nike", cat: "nike", img: "air-jordan-1-high-og-rojo.webp", price: 650, sizes: "10", qty: 1, tag: "", desc: "Air jordan 1 high OG rojo 100% original." },
-  { id: "air-jordan-retro-tour-cellow", name: "Air jordan retro \"tour cellow", brand: "Nike", cat: "nike", img: "air-jordan-retro-tour-cellow.webp", price: 790, sizes: "8", qty: 1, tag: "", desc: "Air jordan retro \"tour cellow 100% original." }
+  { id: "air-jordan-retro-tour-cellow", name: "Air jordan retro \"tour cellow", brand: "Nike", cat: "nike", img: "air-jordan-retro-tour-cellow.webp", price: 790, sizes: "8", qty: 1, tag: "", desc: "Air jordan retro \"tour cellow 100% original." },
+  { id: "air-jordan-13-dune-red", name: "Air jordan 13 \"Dune Red\"", brand: "Nike", cat: "nike", img: "air-jordan-13-dune-red.webp", price: 720, sizes: "7.5", qty: 1, tag: "", desc: "Air jordan 13 \"Dune Red\" 100% original." },
+  { id: "jordan-spizike-low", name: "Jordan spizike low", brand: "Nike", cat: "nike", img: "jordan-spizike-low.webp", price: 500, sizes: "7", qty: 1, tag: "", desc: "Jordan spizike low 100% original." },
+  { id: "air-jordan-3-sail-and-jade-aura", name: "Air jordan 3 Sail and jade aura", brand: "Nike", cat: "nike", img: "air-jordan-3-sail-and-jade-aura.webp", price: 720, sizes: "9.5", qty: 1, tag: "", desc: "Air jordan 3 Sail and jade aura 100% original." },
+  { id: "nike-air-max-95-big-bubble-se", name: "Nike air max 95 \"Big Bubble\" SE", brand: "Nike", cat: "nike", img: "nike-air-max-95-big-bubble-se.webp", price: 650, sizes: "8", qty: 1, tag: "", desc: "Nike air max 95 \"Big Bubble\" SE 100% original." },
+  { id: "nike-v2k-run", name: "Nike v2K Run", brand: "Nike", cat: "nike", img: "nike-v2k-run.webp", price: 390, sizes: "5.5 women", qty: 1, tag: "", desc: "Nike v2K Run 100% original." }
 ];
