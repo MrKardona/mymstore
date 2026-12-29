@@ -130,5 +130,6 @@ const PRODUCTS = [
   { id: "nike-air-max-95-negro", name: "Nike air Max 95 negro", brand: "Nike", cat: "nike", img: "nike-air-max-95-negro.webp", price: 500, sizes: "6.5", qty: 1, tag: "", desc: "Nike air Max 95 negro 100% original." },
   { id: "nike-air-liquid-max", name: "Nike Air Liquid Max", brand: "Nike", cat: "nike", img: "nike-air-liquid-max.webp", price: 780, sizes: "6.5 Y/ 7.5 / 8.5 men", qty: 4, tag: "", desc: "Nike Air Liquid Max 100% original." },
   { id: "salomon-xt-6-plateados", name: "Salomon xt-6 plateados", brand: "Nike", cat: "nike", img: "salomon-xt-6-plateados.webp", price: 650, sizes: "6/6.5/ 7.5/8 women", qty: 1, tag: "", desc: "Salomon xt-6 plateados 100% original." },
-  { id: "nike-air-max-95-big-bubble-i-95", name: "Nike Air Max 95 Big Bubble\" I-95\"", brand: "Nike", cat: "nike", img: "nike-air-max-95-big-bubble-i-95.webp", price: 600, sizes: "8 men", qty: 1, tag: "", desc: "Nike Air Max 95 Big Bubble\" I-95\" 100% original." }
+  { id: "nike-air-max-95-big-bubble-i-95", name: "Nike Air Max 95 Big Bubble\" I-95\"", brand: "Nike", cat: "nike", img: "nike-air-max-95-big-bubble-i-95.webp", price: 600, sizes: "8 men", qty: 1, tag: "", desc: "Nike Air Max 95 Big Bubble\" I-95\" 100% original." },
+  { id: "bolso-jordan", name: "Bolso Jordan", brand: "Nike", cat: "nike", img: "bolso-jordan.webp", price: 550, sizes: "Unica", qty: 1, tag: "", desc: "Bolso Jordan 100% original." }
 ];
